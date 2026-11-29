@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<head>
+    <title>Web Simulasi Statistika</title>
+    <meta charset="utf-8" name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="step">
+        <div id="1" onclick="goToStep(1)">
+            1
+        </div>
+        <div id="2" onclick="goToStep(2)">
+            2
+        </div>
+        <div id="3" onclick="goToStep(3)">
+            3
+        </div>
+        <div id="4" onclick="goToStep(4)">
+            4
+        </div>
+        <div id="5" onclick="goToStep(5)">
+            5
+        </div>
+    </div>
+<div class="screen active">
+    <div class="form">
+    <div class="judul">
+        IDENTITAS
+    </div>
+
+    <div class="kolomtanya">
+    <div class="pertanyaan">
+        Form Kuisioner
+    </div>        
+        <div class="pertanyaan">
+            <label for="nama">
+                Nama : 
+            </label><br>
+            <input type="text" class="teks" id="nama" placeholder="Nama lengkap atau Inisial saja" maxlength="60" required>
+        </div>
+                <div class="pertanyaan">
+            <label for="umur">
+                Usia : 
+            </label><br>
+            <input type="number" class="teks" id="umur" maxlength="3" required>
+        </div>
+                <div class="pertanyaan">
+            <label for="nama">
+                Apakah Anda biasa menggunakan <i> social media</i> minimal 1 jam per hari? 
+            </label><br>
+            <label for="ya">
+                <input type="radio" id="ya" name="sosmed" required>
+                Ya
+            </label>
+            <label for="Tidak">
+                <input type="radio" id="Tidak" name="sosmed" required>
+                Tidak
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <label for="nama">
+                Platform <i>social media</i> apa yang Anda gunakan 
+            </label><br>
+            <label for="tiktok">
+                <input type="checkbox" id="tiktok" name="platform">
+                Tiktok
+            </label>
+            <label for="instagram">
+                <input type="checkbox" id="instagram" name="platform">
+                Instagram  
+            </label>
+            <label for="facebook">
+                <input type="checkbox" id="facebook" name="platform">
+                Facebook
+            </label>
+            <label for="youtube">
+                <input type="checkbox" id="youtube" name="platform">
+                Youtube
+            </label>
+        </div>
+    </div>
+    </div>
+</div>
+<div class="screen">
+    <div class="KotakReels">
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/Doomscroll.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/rumah.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/ironman.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
