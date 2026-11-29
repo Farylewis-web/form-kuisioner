@@ -36,47 +36,54 @@
             <label for="nama">
                 Nama : 
             </label><br>
-            <input type="text" class="teks" id="nama" placeholder="Nama lengkap atau Inisial saja" maxlength="60" required>
+            <input type="text" class="teks" name="nama" id="nama" placeholder="Nama lengkap atau Inisial saja" maxlength="60" required>
         </div>
                 <div class="pertanyaan">
             <label for="umur">
                 Usia : 
             </label><br>
-            <input type="number" class="teks" id="umur" maxlength="3" required>
+            <input type="number" class="teks" name="umur" id="umur" maxlength="3" required>
         </div>
                 <div class="pertanyaan">
-            <label for="nama">
+            <label>
                 Apakah Anda biasa menggunakan <i> social media</i> minimal 1 jam per hari? 
             </label><br>
             <label for="ya">
-                <input type="radio" id="ya" name="sosmed" required>
+                <input type="radio" id="ya" name="sosmed" value="Ya" required>
                 Ya
             </label>
             <label for="Tidak">
-                <input type="radio" id="Tidak" name="sosmed" required>
+                <input type="radio" id="Tidak" name="sosmed" value="Tidak" required>
                 Tidak
             </label>
         </div>
         <div class="pertanyaan">
-            <label for="nama">
-                Platform <i>social media</i> apa yang Anda gunakan 
+            <label>
+                Platform <i>social media</i> apa yang Anda gunakan?
             </label><br>
             <label for="tiktok">
-                <input type="checkbox" id="tiktok" name="platform">
+                <input type="checkbox" id="tiktok" value="Tiktok" name="platform">
                 Tiktok
             </label>
             <label for="instagram">
-                <input type="checkbox" id="instagram" name="platform">
+                <input type="checkbox" id="instagram" value="Instagram" name="platform">
                 Instagram  
             </label>
             <label for="facebook">
-                <input type="checkbox" id="facebook" name="platform">
+                <input type="checkbox" id="facebook" value="Facebook" name="platform">
                 Facebook
             </label>
             <label for="youtube">
-                <input type="checkbox" id="youtube" name="platform">
+                <input type="checkbox" id="youtube" value="Youtube" name="platform">
                 Youtube
             </label>
+            <label for="Lainnya">
+                <input type="checkbox" id="Lainnya" value="Lainnya" name="platform">
+                Lainnya
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <button type="submit" class="submit"> Mulai</button>
         </div>
     </div>
     </div>

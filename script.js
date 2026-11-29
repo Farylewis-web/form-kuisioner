@@ -115,3 +115,34 @@ function goToStep(stepNumber) {
     }
   });
 }
+
+const form = document.querySelector("form");
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzysITFUa5Cao6KPZ8AKfbnQJ-0Ith2adNPhaSFEgGtRzvL3fkINkwcjJNvi7-5CMUy7A/exec";
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const nama = document.getElementById("nama")?.value.trim() || "";
+  const umur = document.getElementById('umur')?.value.trim() || "";
+  const sosmed = document.querySelector('input[name="sosmed"]:checked')?.value || "";
+  const platform = Array.from(
+    document.querySelectorAll('input[name="platform"]:checked')
+  ).map((el) => el.value);
+
+  const payload = { nama, umur, sosmed, platform };
+
+  try {
+    await fetch(SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+
+    alert("Data berhasil dikirim!");
+    form.reset();
+  } catch (error) {
+    console.error("Gagal mengirim:", error);
+    alert("Terjadi kesalahan saat mengirim data.");
+  }
+});

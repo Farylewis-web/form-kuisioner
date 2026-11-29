@@ -14,9 +14,21 @@ body {
     flex-direction: column;
     justify-content: center;
     width: 95dvw;
-    margin: 2.5dvw;
+    margin-top: 7dvh;
+    height: 93dvh;
+    margin-left: 2.5dvw;
+    margin-right: 2.5dvw;
     color: aliceblue;
-    overflow: auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: none;
+}
+.submit {
+    text-align: center;
+    width: 90dvw;
+    font-family: "UI Bold";
+    border-radius: 6px;
+    background-image: linear-gradient(to right, rgb(250,250,250, 1), rgb(200,250,200,1));
 }
 .judul {
     font-size: 60px;
