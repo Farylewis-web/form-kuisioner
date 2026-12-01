@@ -111,4 +111,63 @@ body {
     width: 100%;
     height: auto;
     justify-self: center;
+    z-index: -2;
+}
+.reel-title {
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(to bottom right, rgb(75, 75, 100, 1), rgb(25,25,25), rgb(75, 75, 100, 1));
+    color: aliceblue;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    text-wrap-style: auto;
+}
+.selanjutnya {
+    position: absolute;
+    bottom: 5dvh;
+    left: 2.5dvw;
+    display: none;
+}
+.selanjutnya.on {
+    display: flex;
+}
+.selanjutnya button {
+    border-radius: 10px;
+    font-family: "UI Bold";
+}
+.reel-title div {
+    margin-left: 2.5dvw;
+    margin-right: 2.5dvw;
+}
+
+.reel-item.musik {
+    display: none;
+}
+
+.reel-item.sains {
+    display: none;
+}
+
+.reel-item.teknologi {
+    display: none;
+}
+
+.reel-item.rumah {
+    display: none;
+}
+
+.reel-item.off {
+    display: none;
+}
+.topik button{
+    border: 1px solid aliceblue;
+    padding: 2dvh;
+    background-color: rgb(25, 25, 30, 1);
+    border-radius: 8px;
+    box-shadow: 0 12 32 3px rgba(25, 25, 30, 0.5);
+    background-image: linear-gradient(to right, rgb(25,25,30), rgb(50,50,60));
+    font-size: 15px;
+    color: aliceblue;
+    font-family: "UI Bold";
 }

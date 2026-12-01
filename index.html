@@ -6,24 +6,24 @@
 </head>
 <body>
     <div class="step">
-        <div id="1" onclick="goToStep(1)">
+        <div class="on" data-step="1" id="langkah">
             1
         </div>
-        <div id="2" onclick="goToStep(2)">
+        <div id="langkah" data-step="2">
             2
         </div>
-        <div id="3" onclick="goToStep(3)">
+        <div id="langkah" data-step="3">
             3
         </div>
-        <div id="4" onclick="goToStep(4)">
+        <div id="langkah" data-step="4">
             4
         </div>
-        <div id="5" onclick="goToStep(5)">
+        <div id="langkah" data-step="5">
             5
         </div>
     </div>
-<div class="screen active">
-    <div class="form">
+<div class="screen" data-step="1">
+    <form class="form" id="form1">
     <div class="judul">
         IDENTITAS
     </div>
@@ -86,10 +86,25 @@
             <button type="submit" class="submit"> Mulai</button>
         </div>
     </div>
-    </div>
+</form>
 </div>
-<div class="screen">
+<div class="screen" data-step="2">
     <div class="KotakReels">
+        <form id="form2">
+        <div class="selanjutnya" id="selanjutnya"> <button type="submit"> Sudah selesai scroll?<br>Selanjutnya >>>>>>>>>> </button></div>
+        </form>
+        <div class="reel-item">
+            <div class="reel-title">
+                <div>
+                <div class="judul">
+                    Simulasi Scrolling
+                </div>
+                <div>
+                    Kami akan melakukan beberapa tes mengenai perilaku responden saat scrolling.<br> <br>Silahkan scroll ke bawah ini seperti saat anda menggunakan sosial media biasanya<br> vvv
+                </div>
+                </div>
+            </div>
+        </div>
         <div class="reel-item">
             <div class="reel-vid">
                 <video src="Asset/Doomscroll.mp4" muted loop playsinline preload="metadata"></video>
@@ -97,15 +112,519 @@
         </div>
         <div class="reel-item">
             <div class="reel-vid">
-                <video src="Asset/rumah.mp4" muted loop playsinline preload="metadata"></video>
+                <video src="Asset/1.mp4" muted loop playsinline preload="metadata"></video>
             </div>
         </div>
         <div class="reel-item">
             <div class="reel-vid">
-                <video src="Asset/ironman.mp4" muted loop playsinline preload="metadata"></video>
+                <video src="Asset/2.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/3.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/4.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/5.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/6.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/7.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/8.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/9.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/10.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/11.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/12.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/13.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/14.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/15.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-title">
+                <div>
+                <div class="judul">
+                    Silahkan Lanjut
+                </div>
+                <div>
+                    Sesi simulasi ini sudah selesai, silahkan <i>click</i> tombol "selanjutnya".
+                </div>
+                </div>
             </div>
         </div>
     </div>
+</div>
+<div class="screen" data-step="3">
+    <form class="form" id="form3">
+    <div class="judul">
+        <br> <br>
+        ALGORITMA ASLI
+    </div>
+    <div class="kolomtanya">
+    <div class="pertanyaan">
+        Form kuisioner mengenai algoritma saat ini 
+    </div> 
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Tidak terdorong <-> Sangat terdorong) <br>
+                Seberapa kuatkah dorongan untuk terus melanjutkan <i>scrolling</i> pada simulasi tadi?
+            </label><br>
+            <label for="dorongan1">
+                <input type="radio" id="dorongan1" name="dorongan" value="1" required>
+                1
+            </label>
+            <label for="dorongan2">
+                <input type="radio" id="dorongan2" name="dorongan" value="2" required>
+                2
+            </label>
+            <label for="dorongan3">
+                <input type="radio" id="dorongan3" name="dorongan" value="3" required>
+                3
+            </label>
+            <label for="dorongan4">
+                <input type="radio" id="dorongan4" name="dorongan" value="4" required>
+                4
+            </label>
+            <label for="dorongan5">
+                <input type="radio" id="dorongan5" name="dorongan" value="5" required>
+                5
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Tidak penasaran <-> Sangat penasaran) <br>
+                Apakah konten-konten tersebut memunculkan rasa penasaran terhadap isi konten yang sejenis?
+            </label><br>
+            <label for="penasaran1">
+                <input type="radio" id="penasaran1" name="penasaran" value="1" required>
+                1
+            </label>
+            <label for="penasaran2">
+                <input type="radio" id="penasaran2" name="penasaran" value="2" required>
+                2
+            </label>
+            <label for="penasaran3">
+                <input type="radio" id="penasaran3" name="penasaran" value="3" required>
+                3
+            </label>
+            <label for="penasaran4">
+                <input type="radio" id="penasaran4" name="penasaran" value="4" required>
+                4
+            </label>
+            <label for="penasaran5">
+                <input type="radio" id="penasaran5" name="penasaran" value="5" required>
+                5
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Terasa lelah <-> Terasa fokus) <br>
+                Bagaimanakah kondisi emosi dan kognitif Anda setelah melakukan <i>scrolling</i> pada simulasi tadi
+            </label><br>
+            <label for="emosi1">
+                <input type="radio" id="emosi1" name="emosi" value="1" required>
+                1
+            </label>
+            <label for="emosi2">
+                <input type="radio" id="emosi2" name="emosi" value="2" required>
+                2
+            </label>
+            <label for="emosi3">
+                <input type="radio" id="emosi3" name="emosi" value="3" required>
+                3
+            </label>
+            <label for="emosi4">
+                <input type="radio" id="emosi4" name="emosi" value="4" required>
+                4
+            </label>
+            <label for="emosi5">
+                <input type="radio" id="emosi5" name="emosi" value="5" required>
+                5
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Tidak relevan <-> Sangat relevan) <br>
+                Seberapa relevan kah konten-konten <i>scrolling</i> pada simulasi tadi dengan preferensi/minat Anda?
+            </label><br>
+            <label for="relevansi1">
+                <input type="radio" id="relevansi1" name="relevansi" value="1" required>
+                1
+            </label>
+            <label for="relevansi2">
+                <input type="radio" id="relevansi2" name="relevansi" value="2" required>
+                2
+            </label>
+            <label for="relevansi3">
+                <input type="radio" id="relevansi3" name="relevansi" value="3" required>
+                3
+            </label>
+            <label for="relevansi4">
+                <input type="radio" id="relevansi4" name="relevansi" value="4" required>
+                4
+            </label>
+            <label for="relevansi5">
+                <input type="radio" id="relevansi5" name="relevansi" value="5" required>
+                5
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <button type="submit" class="submit"> Selanjutnya</button>
+        </div>
+    </div>
+</form>
+</div>
+<div class="screen" data-step="4">
+    <div class="KotakReels">
+        <form id="form4">
+        <div class="selanjutnya" id="selanjutnya2"> <button type="submit"> Sudah selesai scroll?<br>Selanjutnya >>>>>>>>>> </button></div>
+        </form>
+        <div class="reel-item">
+            <div class="reel-title">
+                <div>
+                <div class="judul">
+                    Simulasi Scrolling 2
+                </div>
+                <div>
+                    Kami mengubah algoritma yang dipakai dalam simulasi dengan metode yang sudah diperbaiki<br> <br>Silahkan scroll ke bawah ini seperti saat anda menggunakan sosial media biasanya<br> vvv
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/Doomscroll.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/1.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/2.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-vid">
+                <video src="Asset/3.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item">
+            <div class="reel-title">
+                <div>
+                <div class="judul">
+                    Apakah anda tertarik?
+                </div>
+                <div>
+                    Kami mendeteksi adanya <i>scrolling</i> cepat dan berlebih<br> <br>Apakah ada topik di bawah ini yang membuat anda penasaran?<br>
+                </div><br>
+                <div class="topik">
+                    <button onclick="munculkan('musik')">Musik</button>
+                    <button onclick="munculkan('sains')">Sains</button><br>
+                    <button onclick="munculkan('teknologi')">Teknologi</button>
+                    <button onclick="munculkan('rumah')">Rumah</button>
+                </div><br>
+                <div>
+                    Jika sudah, silahkan lanjut scroll<br>vvvv
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="reel-item musik">
+            <div class="reel-vid">
+                <video src="Asset/Musik1.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item musik">
+            <div class="reel-vid">
+                <video src="Asset/Musik2.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item musik">
+            <div class="reel-vid">
+                <video src="Asset/Musik3.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item musik">
+            <div class="reel-vid">
+                <video src="Asset/Musik4.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item musik">
+            <div class="reel-vid">
+                <video src="Asset/Musik5.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item sains">
+            <div class="reel-vid">
+                <video src="Asset/Sains1.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item sains">
+            <div class="reel-vid">
+                <video src="Asset/Sains2.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item sains">
+            <div class="reel-vid">
+                <video src="Asset/Sains3.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item sains">
+            <div class="reel-vid">
+                <video src="Asset/Sains4.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item sains">
+            <div class="reel-vid">
+                <video src="Asset/Sains5.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item teknologi">
+            <div class="reel-vid">
+                <video src="Asset/Teknologi1.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item teknologi">
+            <div class="reel-vid">
+                <video src="Asset/Teknologi2.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item teknologi">
+            <div class="reel-vid">
+                <video src="Asset/Teknologi3.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item teknologi">
+            <div class="reel-vid">
+                <video src="Asset/Teknologi4.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item teknologi">
+            <div class="reel-vid">
+                <video src="Asset/Teknologi5.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item rumah">
+            <div class="reel-vid">
+                <video src="Asset/Rumah1.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item rumah">
+            <div class="reel-vid">
+                <video src="Asset/12.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div><div class="reel-item rumah">
+            <div class="reel-vid">
+                <video src="Asset/Rumah2.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div><div class="reel-item rumah">
+            <div class="reel-vid">
+                <video src="Asset/Rumah3.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div><div class="reel-item rumah">
+            <div class="reel-vid">
+                <video src="Asset/Rumah4.mp4" muted loop playsinline preload="metadata"></video>
+            </div>
+        </div>
+        <div class="reel-item off">
+            <div class="reel-title">
+                <div>
+                <div class="judul">
+                    Silahkan Lanjut
+                </div>
+                <div>
+                    Sesi simulasi ini sudah selesai, silahkan <i>click</i> tombol "selanjutnya".
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="screen active" data-step="5">
+    <form class="form" id="form5">
+    <div class="judul">
+        <br> <br>
+        ALGORITMA BARU
+    </div>
+    <div class="kolomtanya">
+    <div class="pertanyaan">
+        Form kuisioner mengenai algoritma yang baru tadi
+    </div> 
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Tidak terdorong <-> Sangat terdorong) <br>
+                Seberapa kuatkah dorongan untuk terus melanjutkan <i>scrolling</i> pada simulasi tadi?
+            </label><br>
+            <label for="dorongan11">
+                <input type="radio" id="dorongan11" name="dorongan1" value="1" required>
+                1
+            </label>
+            <label for="dorongan21">
+                <input type="radio" id="dorongan21" name="dorongan1" value="2" required>
+                2
+            </label>
+            <label for="dorongan31">
+                <input type="radio" id="dorongan31" name="dorongan1" value="3" required>
+                3
+            </label>
+            <label for="dorongan41">
+                <input type="radio" id="dorongan41" name="dorongan1" value="4" required>
+                4
+            </label>
+            <label for="dorongan51">
+                <input type="radio" id="dorongan51" name="dorongan1" value="5" required>
+                5
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Tidak penasaran <-> Sangat penasaran) <br>
+                Apakah konten-konten tersebut memunculkan rasa penasaran terhadap isi konten yang sejenis?
+            </label><br>
+            <label for="penasaran11">
+                <input type="radio" id="penasaran11" name="penasaran1" value="1" required>
+                1
+            </label>
+            <label for="penasaran21">
+                <input type="radio" id="penasaran21" name="penasaran1" value="2" required>
+                2
+            </label>
+            <label for="penasaran31">
+                <input type="radio" id="penasaran31" name="penasaran1" value="3" required>
+                3
+            </label>
+            <label for="penasaran41">
+                <input type="radio" id="penasaran41" name="penasaran1" value="4" required>
+                4
+            </label>
+            <label for="penasaran51">
+                <input type="radio" id="penasaran51" name="penasaran1" value="5" required>
+                5
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Terasa lelah <-> Terasa fokus) <br>
+                Bagaimanakah kondisi emosi dan kognitif Anda setelah melakukan <i>scrolling</i> pada simulasi tadi
+            </label><br>
+            <label for="emosi11">
+                <input type="radio" id="emosi11" name="emosi1" value="1" required>
+                1
+            </label>
+            <label for="emosi21">
+                <input type="radio" id="emosi21" name="emosi1" value="2" required>
+                2
+            </label>
+            <label for="emosi31">
+                <input type="radio" id="emosi31" name="emosi1" value="3" required>
+                3
+            </label>
+            <label for="emosi41">
+                <input type="radio" id="emosi41" name="emosi1" value="4" required>
+                4
+            </label>
+            <label for="emosi51">
+                <input type="radio" id="emosi51" name="emosi1" value="5" required>
+                5
+            </label>
+        </div>
+        <div class="pertanyaan">
+            <label>
+                Menurut Anda, Dalam skala 1 - 5 (Tidak relevan <-> Sangat relevan) <br>
+                Seberapa relevan kah konten-konten <i>scrolling</i> pada simulasi tadi dengan preferensi/minat Anda?
+            </label><br>
+            <label for="relevansi11">
+                <input type="radio" id="relevansi11" name="relevansi1" value="1" required>
+                1
+            </label>
+            <label for="relevansi21">
+                <input type="radio" id="relevansi21" name="relevansi1" value="2" required>
+                2
+            </label>
+            <label for="relevansi31">
+                <input type="radio" id="relevansi31" name="relevansi1" value="3" required>
+                3
+            </label>
+            <label for="relevansi41">
+                <input type="radio" id="relevansi41" name="relevansi1" value="4" required>
+                4
+            </label>
+            <label for="relevansi51">
+                <input type="radio" id="relevansi51" name="relevansi1" value="5" required>
+                5
+            </label>
+        </div>
+         <div class="pertanyaan">
+            <label for="kurang">
+             Apakah ada momen saat simulasi di mana algoritma terasa kurang pas atau terlalu memaksa?
+            <input type="text" class="teks" name="kurang" id="kurang" placeholder="Isi secukupnya" maxlength="500" required>
+        </div>
+        <div class="pertanyaan">
+            <label for="bagian">
+                Bagian atau mekanisme apa dari feed yang disesuaikan ini yang paling membuat Anda ingin berhenti atau justru membuat Anda tetap bertahan?
+            </label><br>
+            <input type="text" class="teks" name="bagian" id="bagian" placeholder="Isi secukupnya" maxlength="500" required>
+        </div>
+        <div class="pertanyaan">
+            <button type="submit" class="submit"> Submit</button>
+        </div>
+    </div>
+</form>
+</div>
+<div class="screen" data-step="6">
+    <form class="form">
+    <div class="judul">
+        RESPON ANDA TELAH KAMI TERIMA<br>
+    </div>
+    <div class="pertanyaan">Terimakasih Banyak Atas Waktunya</div>
 </div>
     <script src="script.js"></script>
 </body>
